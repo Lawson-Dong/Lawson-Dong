@@ -1,55 +1,40 @@
 <h1 align="center">Hi, I'm Lawson 👋</h1>
 
 <p align="center">
-  Physics + Cognitive Science undergraduate at <b>UC San Diego</b><br>
-  Exploring intelligence through physics, cognition, and computation.
-</p>
-
-<p align="center">
-  <a href="https://lawson-dong.vercel.app/">
-    <img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&amp;size=24&amp;duration=2600&amp;pause=1200&amp;color=58A6FF&amp;center=true&amp;vCenter=true&amp;width=680&amp;height=50&amp;lines=Computational+Physics;Cognitive+Science;AI+Research;AI+Full-stack+Engineering" width="680" alt="Computational Physics · Cognitive Science · AI Research · AI Full-stack Engineering">
-  </a>
-</p>
-
-<p align="center">
-  <code>Computational Physics</code> · <code>Cognitive Science</code><br>
-  <code>AI Research</code> · <code>AI Full-stack Engineering</code>
-</p>
-
-<p align="center">
-  <img src="./assets/white-cat.gif" width="176" height="176" alt="A white pixel cat with one blue eye and one golden eye, blinking and swishing its tail">
+  Undergraduate at <b>UC San Diego</b><br>
+  I build data pipelines for robot learning and study how neural networks represent information.
 </p>
 
 <p align="center">
   <a href="https://lawson-dong.vercel.app/">Website</a> ·
-  <a href="https://dev.to/lawson_dong">DEV Community</a> ·
-  <a href="https://github.com/Lawson-Dong/representation-alignment-">Research</a> ·
-  <a href="https://github.com/Lawson-Dong/agent-skill">Agent Skills</a> ·
-  <a href="https://github.com/Lawson-Dong/leetcode-solution">LeetCode</a>
+  <a href="https://dev.to/lawson_dong">Writing</a> ·
+  <a href="https://github.com/Lawson-Dong/representation-alignment-">Research notes</a>
 </p>
 
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=Lawson-Dong&amp;label=Profile+views&amp;color=58a6ff&amp;style=flat-square" alt="Profile view counter">
-</p>
+## What I'm building
+
+<img align="right" src="./assets/white-cat.gif" width="116" height="116" alt="A white pixel cat with one blue eye and one golden eye">
+
+**[WaterPipe AI](https://github.com/Lawson-Dong/WaterPipe-AI-Data-Infra) · Data infrastructure for embodied AI**
+
+When two robot arms pass a cube in midair, how can you tell from the recording whether the handoff worked?
+
+The cube’s final position alone can’t tell you whether the second arm caught it in midair or picked it up off the table. I’m building a pipeline that records manipulation tasks in ManiSkill 3 and MuJoCo, saves trajectories to HDF5, and [checks the handoff offline](https://github.com/Lawson-Dong/WaterPipe-AI-Data-Infra#offline-validation). One check looks for at least two consecutive frames where both grippers hold the cube before the second arm takes over.
+
+## Selected experiments
+
+**[TailNet](https://github.com/Lawson-Dong/Dynamic-correction-of-GPD-distribution-DL/blob/Deep-Learning-Model/tail_model.py) · Modeling rare losses**
+
+How likely is tomorrow’s loss to exceed a threshold, and if it does, by how much? I use a neural network to estimate the probability of crossing the threshold and a gated mixture of generalized Pareto distributions to model the excess loss.
+
+**[Representation geometry in ResNets](https://github.com/Lawson-Dong/Depth-Associated-Late-Stage-Representational-Anisotropy-in-Pretrained-ResNets/tree/main/experiment_1) · Where does effective dimensionality peak?**
+
+I measured effective dimensionality using the participation ratio across 100 pairs of image classes. The average peaked at the end of Layer 4 in ResNet-18 and ResNet-34, but at the end of Layer 3 in ResNet-50, ResNet-101, and ResNet-152.
+
+**[nano-GPT](https://github.com/Lawson-Dong/nano-GPT) · A small Transformer from scratch**
+
+I reimplemented a GPT-style language model in PyTorch to follow the full path from tokenizing Shakespeare to sampling text on a laptop CPU.
 
 ---
 
-### A little about me
-
-- 🔬 Studying how neural representations evolve across layers: geometry, dynamics, and interpretability.
-- 🧠 Exploring machine learning, computational cognitive science, and AI alignment.
-- ⚙️ Building AI agents, context and harness systems, and tools for research.
-- 📐 Learning by connecting mathematical ideas with working code.
-
-### Things I'm working on
-
-| Project | What you'll find |
-| --- | --- |
-| [Representation Analysis](https://github.com/Lawson-Dong/representation-alignment-) | Experiments on neural representation geometry, visual cortex RSA, and CLIP semantic composition. |
-| [Agent Skills](https://github.com/Lawson-Dong/agent-skill) | Reusable workflows for research, visualization, and engineering. |
-| [Personal Website](https://lawson-dong.vercel.app/) | Research notes, context engineering, and interactive math visualizations. |
-| [LeetCode Solutions](https://github.com/Lawson-Dong/leetcode-solution) | Python solutions and the reasoning behind them. |
-
-Outside the terminal: **MyGO!!!!!** & **Girls Band Cry** 🎸
-
-<p align="center"><i>Stay curious. Build things. Follow the questions.</i></p>
+Outside the terminal · **MyGO!!!!!** & **Girls Band Cry** 🎸
