@@ -15,11 +15,11 @@
 
 <img align="right" src="./assets/white-cat.gif" width="116" height="116" alt="A white pixel cat with one blue eye and one golden eye">
 
-**[WaterPipe AI](https://github.com/Lawson-Dong/WaterPipe-AI-Data-Infra) · Data infrastructure for embodied AI**
+**[WaterPipe AI](https://github.com/Lawson-Dong/WaterPipe-AI-Data-Infra) · Data for embodied AI and world models**
 
-When two robot arms pass a cube in midair, how can you tell from the recording whether the handoff worked?
+We’re developing an industrial-grade data pipeline to provide diverse, high-quality datasets for training embodied AI systems and world models.
 
-The cube’s final position alone can’t tell you whether the second arm caught it in midair or picked it up off the table. I’m building a pipeline that records manipulation tasks in ManiSkill 3 and MuJoCo, saves trajectories to HDF5, and [checks the handoff offline](https://github.com/Lawson-Dong/WaterPipe-AI-Data-Infra#offline-validation). One check looks for at least two consecutive frames where both grippers hold the cube before the second arm takes over.
+The current pipeline collects and [validates trajectories](https://github.com/Lawson-Dong/WaterPipe-AI-Data-Infra#offline-validation) for single-arm and dual-arm tasks in ManiSkill 3 and MuJoCo.
 
 ## Selected experiments
 
