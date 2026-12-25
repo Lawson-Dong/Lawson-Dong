@@ -2,7 +2,7 @@
 
 <p align="center">
   Undergraduate at <b>UC San Diego</b><br>
-  I build data pipelines for robot learning and study how neural networks represent information.
+  I research AI algorithms and build data infrastructure for embodied AI.
 </p>
 
 <p align="center">
