@@ -37,12 +37,6 @@ I measured effective dimensionality using the participation ratio across 100 pai
 
 I’m organizing my project notes around three topics: AI models and algorithms, AI infrastructure, and data infrastructure.
 
-[Research notes on representation alignment](https://github.com/Lawson-Dong/representation-alignment-)
-
-**[nano-GPT](https://github.com/Lawson-Dong/nano-GPT) · A small Transformer from scratch**
-
-I reimplemented a GPT-style language model in PyTorch to follow the full path from tokenizing Shakespeare to sampling text on a laptop CPU.
-
 ---
 
 Outside the terminal · **MyGO!!!!!** & **Girls Band Cry** 🎸
