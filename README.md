@@ -8,7 +8,7 @@
 <p align="center">
   <a href="https://lawson-dong.vercel.app/">Website</a> ·
   <a href="https://dev.to/lawson_dong">Writing</a> ·
-  <a href="https://github.com/Lawson-Dong/representation-alignment-">Research notes</a>
+  <a href="#technical-and-research-notes">Technical and research notes</a>
 </p>
 
 ## What I'm building
@@ -30,6 +30,14 @@ How likely is tomorrow’s loss to exceed a threshold, and if it does, by how mu
 **[Representation geometry in ResNets](https://github.com/Lawson-Dong/Depth-Associated-Late-Stage-Representational-Anisotropy-in-Pretrained-ResNets/tree/main/experiment_1) · Where does effective dimensionality peak?**
 
 I measured effective dimensionality using the participation ratio across 100 pairs of image classes. The average peaked at the end of Layer 4 in ResNet-18 and ResNet-34, but at the end of Layer 3 in ResNet-50, ResNet-101, and ResNet-152.
+
+## Technical and research notes
+
+**[AI-Stack-Handbook](https://github.com/Lawson-Dong/AI-Stack-Handbook)**
+
+I’m organizing my project notes around three topics: AI models and algorithms, AI infrastructure, and data infrastructure.
+
+[Research notes on representation alignment](https://github.com/Lawson-Dong/representation-alignment-)
 
 **[nano-GPT](https://github.com/Lawson-Dong/nano-GPT) · A small Transformer from scratch**
 
